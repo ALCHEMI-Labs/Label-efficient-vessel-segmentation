@@ -16,7 +16,6 @@ Segmentation models based on 6 architectures were trained on 16, 32, and 80 labe
 | `HybridResnetVit.py` | dual-path ResNet-50 and ViT-B/16 encoder with a fusion head |
 | `sam.py` | zero-shot SAM (ViT-B) with intensity-based point prompts inside the Dr-SAM boxes |
 | `all_metrics_combined_long.csv` | per-image test Dice and IoU for every model, data fraction, seed, and fold (52,500 rows) |
-| `paper_stats.py` | rebuilds Tables 2 and 3 and Supplementary Table S1 from the CSV |
 
 
 ## Dataset
