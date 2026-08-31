@@ -20,7 +20,7 @@ Segmentation models based on 6 architectures were trained on 16, 32, and 80 labe
 
 ## Dataset
 
-[Dr-SAM dataset](https://github.com/vazgenzohranyan/Dr.SAM) (500 X-ray angiograms of the infrarenal aorta and iliac arteries with expert annotations and boxes) is not distributed in this repo; download it from its own repository and point the scripts at it.
+[Dr-SAM dataset](https://github.com/vazgenzohranyan/Dr.SAM) (500 X-ray angiograms of the infrarenal aorta and iliac arteries with expert annotations and boxes) is not distributed in this repo, download it from its own repository and point the scripts at it.
 
 ## Dependencies
 
