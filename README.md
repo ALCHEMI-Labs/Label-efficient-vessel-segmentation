@@ -6,27 +6,18 @@ Segmentation models based on 6 architectures were trained on 16, 32, and 80 labe
 
 ## Contents of this repo
 
-| File | Description |
-
+| File | What it is |
 |---|---|
+| `x0Diffusion.py` | x0-prediction diffusion segmenter (the proposed model) |
+| `eDiffusion.py` | epsilon-prediction ablation, same architecture, MSE loss in noise space |
+| `Resnet.py` | ResNet-50 UNet |
+| `DeeplabV3.py` | DeepLabV3 with a ResNet-50 encoder |
+| `ViT.py` | ViT-B/16 encoder with a DPT decoder |
+| `HybridResnetVit.py` | dual-path ResNet-50 and ViT-B/16 encoder with a fusion head |
+| `sam.py` | zero-shot SAM (ViT-B) with intensity-based point prompts inside the Dr-SAM boxes |
+| `all_metrics_combined_long.csv` | per-image test Dice and IoU for every model, data fraction, seed, and fold (52,500 rows) |
+| `paper_stats.py` | rebuilds Tables 2 and 3 and Supplementary Table S1 from the CSV |
 
-| x0Diffusion.py | x0-prediction diffusion segmenter (proposed architecture) |
-
-| eDiffusion.py | epsilon-prediction ablation, same architecture, MSE loss in noise space |
-
-| Resnet.py | ResNet-50 UNet |
-
-| DeeplabV3.py | DeepLabV3 with ResNet-50 backbone |
-
-| ViT.py | ViT-B/16 backbone with DPT decoder |
-
-| HybridResnetVit.py | Dual-path ResNet-50 and ViT-B/16 backbones with fusion head |
-
-| sam.py | zero-shot SAM (ViT-B) with intensity-based point prompts inside Dr-SAM boxes |
-
-| all_metrics_combined_long.csv | per-image test Dice and IoU for each model and data fraction, 52,500 rows |
-
-| paper_stats.py | builds Table 2 and Table 3, as well as Supplementary Table S1 from the CSV |
 
 ## Dataset
 
