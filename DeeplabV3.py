@@ -468,7 +468,7 @@ def _(
 
             # MODEL (same DeepLabV3 as your original function)
             model = smp.DeepLabV3(
-                encoder_name="resnet34",
+                encoder_name="resnet50",
                 encoder_depth=5,
                 encoder_weights=None,
                 encoder_output_stride=8,
